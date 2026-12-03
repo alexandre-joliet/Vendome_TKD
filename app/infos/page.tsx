@@ -259,7 +259,7 @@ const Infos = () => {
                                     <li>2 photos d'identité</li>
                                     <li>
                                         <a
-                                            href="/files/Fiche Inscription Vendôme Taekwondo 2025.pdf"
+                                            href="/files/Fiche Inscription Vendôme Taekwondo 2026.pdf"
                                             target="_blank"
                                         >
                                             Fiche d'inscription
